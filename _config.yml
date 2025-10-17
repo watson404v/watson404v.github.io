@@ -1,0 +1,16 @@
+# サイトの基本設定
+title: watson404v's Portfolio
+author: watson404v
+description: "watson404vのポートフォリオサイトです。"
+url: "https://watson404v.github.io"
+baseurl: "" # ユーザーサイトの場合は空のままにします
+
+# Jekyllのテーマ (シンプルなものを選んでいます)
+theme: jekyll-theme-minimal
+
+# ブログ記事のURL形式
+permalink: /blog/:year/:month/:day/:title.html
+
+# プラグイン
+plugins:
+  - jekyll-feed

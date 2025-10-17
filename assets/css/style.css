@@ -1,0 +1,20 @@
+/* 基本的なスタイルとフォント設定 */
+body {
+  font-family: 'Sawarabi Gothic', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* 簡単なナビゲーションのスタイル */
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+main {
+  padding: 20px 0;
+}
